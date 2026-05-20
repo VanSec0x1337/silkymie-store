@@ -2,7 +2,7 @@
 <html lang="id">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="description" content="Silkymie - Silky Agar-Agar Pudding Noodles, dessert mie pudding unik, lembut, dan aesthetic." />
     <meta name="author" content="Silkymie" />
     <title>Silkymie | Silky Dessert Premium</title>
@@ -15,6 +15,10 @@
     <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
   </head>
   <body class="bg-[#F8F1E7] text-[#5B4636] overflow-x-hidden antialiased">
+    <audio id="background-music" hidden preload="auto" loop aria-hidden="true">
+      <source src="assets/music/music.mp3" type="audio/mpeg" />
+    </audio>
+
     <div class="page-overlay fixed inset-0 pointer-events-none bg-[radial-gradient(circle_at_top_left,_rgba(255,255,255,0.85),_transparent_40%),radial-gradient(circle_at_bottom_right,_rgba(167,196,160,0.18),_transparent_30%)]"></div>
 
     <header class="sticky top-0 z-50 bg-[#FFFDF9]/90 backdrop-blur-xl shadow-sm">
@@ -334,6 +338,10 @@
         <p class="mt-8 text-center text-sm text-[#5B4636]/60">Silkymie © 2026. All rights reserved.</p>
       </div>
     </footer>
+
+    <button id="music-toggle" class="music-toggle" type="button" aria-label="Unmute background music" aria-pressed="false">
+      <span class="music-toggle-icon" aria-hidden="true">🔇</span>
+    </button>
 
     <a href="https://wa.me/6281328512557" class="whatsapp-float" aria-label="Chat via WhatsApp">
       <img src="assets/icons/whatsapp.svg" alt="WhatsApp" class="h-6 w-6" />
