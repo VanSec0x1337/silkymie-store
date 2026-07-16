@@ -1,5 +1,7 @@
 # Silkymie Landing Page
 
+Link deploy : https://silkymie-store.vercel.app/
+
 Landing page responsive untuk brand dessert premium "Silkymie" dengan tema soft pastel elegan.
 
 ## Struktur Folder
