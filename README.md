@@ -187,45 +187,71 @@ Basic metadata is included to improve page discoverability and sharing.
 
 </div>
 
-┌───────────────────────────────────────────┐
-│                  HERO                     │
-│       Brand • Dessert • Primary CTA       │
-└────────────────────┬──────────────────────┘
-                     │
-                     ▼
-┌───────────────────────────────────────────┐
-│                  MENU                     │
-│           Dessert / Product Showcase      │
-└────────────────────┬──────────────────────┘
-                     │
-                     ▼
-┌───────────────────────────────────────────┐
-│                  ABOUT                    │
-│             Brand Story / Identity        │
-└────────────────────┬──────────────────────┘
-                     │
-                     ▼
-┌───────────────────────────────────────────┐
-│               EXPERIENCE                  │
-│            Premium Brand Experience       │
-└────────────────────┬──────────────────────┘
-                     │
-                     ▼
-┌───────────────────────────────────────────┐
-│                   FAQ                     │
-│          Frequently Asked Questions       │
-└────────────────────┬──────────────────────┘
-                     │
-                     ▼
-┌───────────────────────────────────────────┐
-│              CONTACT / CTA                │
-│             WhatsApp / Social             │
-└────────────────────┬──────────────────────┘
-                     │
-                     ▼
-┌───────────────────────────────────────────┐
-│                  FOOTER                   │
-└───────────────────────────────────────────┘
+<div align="center">
+
+🌸 Section
+
+✨ Purpose
+
+🏠 HERO
+
+Brand introduction • Dessert • Primary CTA
+
+↓
+
+
+
+🍰 MENU
+
+Dessert & product showcase
+
+↓
+
+
+
+🤍 ABOUT
+
+Brand story & identity
+
+↓
+
+
+
+✨ EXPERIENCE
+
+Premium brand experience
+
+↓
+
+
+
+❓ FAQ
+
+Frequently asked questions
+
+↓
+
+
+
+💬 CONTACT / CTA
+
+WhatsApp & social media
+
+↓
+
+
+
+🦶 FOOTER
+
+Additional information & navigation
+
+</div>
+
+<div align="center">
+
+HERO↓MENU↓ABOUT↓EXPERIENCE↓FAQ↓CONTACT / CTA↓FOOTER
+
+</div>
 
 <div align="center">
 
